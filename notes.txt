@@ -1,0 +1,2 @@
+The Size of Mobile Screen is 767px, when you need to use media for mobile use like this:
+@media (max-width:767px)
